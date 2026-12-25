@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>ThingsToDo</title>
+    <link rel="stylesheet" href="Styles/StyleSheet.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300..800&family=Galindo&family=Radio+Canada:ital,wght@0,300..700;1,300..700&display=swap"
+        rel="stylesheet">
+    <style>
+	        #thingstodo_header {
+            background-image: url("./Images/hpheader.jpg");
+			background-position: center;
+            padding: 2.2rem;
+            padding-bottom: 50px;
+            margin: 0;
+            position: relative;
+            width: 100%;
+            top: 0;
+        }
+     </style>
+</head>
+
+<body class="throughoutpages">
+    <main>
+
+        <!-- navigation area starts -->
+        <nav>
+            <img src="Images/iceland.svg" alt="Iceland header-icon" class="header-icon" />
+            <ul>
+                <li><a href="HomeIceland.html">Home</a></li>
+                <li><a href="accommodations.html">Accommodations</a></li>
+                <li><a href="FunFacts.html">Fun Facts</a></li>
+                <li><a href="MultiMedia.html">Resources</a></li>
+            </ul>
+            <button id="scrollToTopBtn">Scroll to top</button>
+        </nav>
+        <header id="thingstodo_header">
+            <h1 class="ThingsToDo_title">Things To Do</h1>
+        </header>
+        <article class="ThingsToDo">
+            <article class="travelGuide">
+
+                <div class="TG_Overview">
+                    <h2 id="overview" class="hp_overview">Things to Do & Places to Dine</h2>
+                    <div class="description">
+                        <p>Explore the best of Iceland with top food spots like Bæjarins Beztu Pylsur, Hlemmur Mathöll, Reykjavík Chips, and Friðheimar,
+                        paired with unforgettable attractions. Relax at Sky Lagoon or the Blue Lagoon, go whale watching with Elding, or snorkel between
+                        tectonic plates for a truly unique adventure.
+                            <br>
+                        </p>
+                    </div>
+                </div>
+            </article>
+        </article>
+
+        <!-- Restaurant Gallery starts -->
+        <section class="r_gallery">
+                <h2 class="section_title">Restaurants To Try
+                </h2>
+            <div class="content_wrapper">
+
+                <div class="gallery_item">
+                    <h3 id="restaurant1" class="gallery_title" style="color: #60412E;">Bæjarins Beztu Pylsur</h3>
+                    <div class="restaurant_description">
+                        <a href="https://bbp.is/" target="_blank"><img class="gallery_image"
+                                src="Images/restaurant1.jpg" alt="Bæjarins Beztu Pylsur" width="300"></a>
+                    </div>
+                </div>
+
+                <div class="gallery_item">
+                    <h3 id="restaurant2" class="gallery_title" style="color: #60412E;">Hlemmur Mathöll</h3>
+                    <div class="restaurant_description">
+                        <a href="http://www.hlemmurmatholl.is/" target="_blank"><img class="gallery_image"
+                                src="Images/restaurant2.jpg" alt="Hlemmur Mathöll" width="300"></a>
+                    </div>
+                </div>
+
+                <div class="gallery_item">
+                    <h3 id="restaurant3" class="gallery_title" style="color: #60412E;">Reykjavík Chips</h3>
+                    <div class="restaurant_description">
+                        <a href="https://www.reykjavikchips.is/" target="_blank"><img class="gallery_image"
+                                src="Images/restaurant3.jpg" alt="Reykjavík Chips" width="300"></a>
+                    </div>
+                </div>
+
+                <div class="gallery_item">
+                    <h3 id="restaurant4" class="gallery_title" style="color: #60412E;">Friðheimar</h3>
+                    <div class="restaurant_description">
+                        <a href="https://fridheimar.is/" target="_blank"><img class="gallery_image"
+                                src="Images/restaurant4.jpg" alt="Friðheimar" width="300"></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Attractions Gallery starts -->
+        <section class="a_gallery">
+                <h2 class="section_title">Attractions You Can't Miss
+                </h2>
+            <div class="content_wrapper">
+                <div class="gallery_item">
+                    <h3 class="gallery_title" style="color: #60412E;">Sky Lagoon</h3>
+                    <div class="attraction_description">
+                        <a href="https://www.skylagoon.com/" target="_blank"><img class="gallery_image"
+                                src="Images/attraction1.jpg" alt="Sky Lagoon" width="300"></a>
+                    </div>
+                </div>
+
+                <div class="gallery_item">
+                    <h3 class="gallery_title" style="color: #60412E;">Elding Whale Watching</h3>
+                    <div class="attraction_description">
+                        <a href="https://elding.is/" target="_blank"><img class="gallery_image"
+                                src="Images/attraction2.jpg" alt="Elding Whale Watching" width="300"></a>
+                    </div>
+                </div>
+
+                <div class="gallery_item">
+                    <h3 class="gallery_title" style="color: #60412E;">Blue Lagoon</h3>
+                    <div class="attraction_description">
+                        <a href="https://www.bluelagoon.com/" target="_blank"><img class="gallery_image"
+                                src="Images/attraction3.jpg" alt="Blue Lagoon" width="300"></a>
+                    </div>
+                </div>
+
+                <div class="gallery_item">
+                    <h3 class="gallery_title" style="color: #60412E;">Tectonic Plate Snorkeling</h3>
+                    <div class="attraction_description">
+                        <a href="https://www.getyourguide.com/silfra-l91678/snorkel-with-the-trolls-drysuit-snorkeling-in-silfra-t166737/?ranking_uuid=13c48ccb-eb54-43f2-b0f0-2e52f84baa72"
+                            target="_blank"><img class="gallery_image" src="Images/attraction4.jpg"
+                                alt="Tectonic Plate Snorkeling" width="300"></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer starts -->
+        <footer>
+            <div id="about">
+            </div>
+            <p>IcelandTravel</p>
+            <p>McKenna Kewin FINAL</p>
+        </footer>
+
+    </main>
+    <script src="./js/script.js"></script>
+</body>
+
+</html>

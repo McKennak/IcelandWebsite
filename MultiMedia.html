@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Resources</title>
+    <link rel="stylesheet" href="Styles/StyleSheet.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300..800&family=Galindo&family=Radio+Canada:ital,wght@0,300..700;1,300..700&display=swap"
+        rel="stylesheet">
+    <style>
+        #resources_header {
+            background-image: url("./Images/hpheader.jpg");
+            background-position: center;
+            padding: 2.2rem;
+            padding-bottom: 50px;
+            margin: 0;
+            position: relative;
+            width: 100%;
+            top: 0;
+        }
+    </style>
+</head>
+
+<body class="throughoutpages">
+    <main>
+
+        <!-- navigation area starts -->
+        <nav>
+            <img src="Images/iceland.svg" alt="Iceland header-icon" class="header-icon" />
+            <ul>
+                <li><a href="HomeIceland.html">Home</a></li>
+                <li><a href="ThingsToDo.html">Things To Do</a></li>
+                <li><a href="Accommodations.html">Accommodations</a></li>
+                <li><a href="FunFacts.html">Fun Facts</a></li>
+            </ul>
+            <button id="scrollToTopBtn">Scroll to top</button>
+        </nav>
+        <header id="resources_header">
+            <h1 class="resources_title">Resources</h1>
+        </header>
+
+        <!-- background info on page-->
+        <section class="faq">
+            <article class="travelGuide">
+
+                <div class="TG_Overview">
+                    <h2 id="overview" class="res_overview">Iceland Info Hub</h2>
+                    <div class="description">
+                        <p>Find everything you need to plan your Iceland adventure in one place. Browse frequently asked
+                            questions, explore helpful travel tips,
+                            and watch learning videos about Iceland’s nature, culture, and must-see sights. Whether
+                            you’re preparing for your first visit or looking
+                            to deepen your knowledge, this page has you covered.
+                            <br>
+                        </p>
+                    </div>
+                </div>
+            </article>
+
+            <table class="faq_table">
+                <tr>
+                    <th>Question</th>
+                    <th>Answer</th>
+                </tr>
+                <tr>
+                    <td>What is the best time to visit Iceland?</td>
+                    <td>The best time depends on what you want to do. Summer (June–August) offers mild weather and long
+                        days, while winter (December–February) is ideal for seeing the northern lights.</td>
+                </tr>
+                <tr>
+                    <td>How do I get around Iceland?</td>
+                    <td>Most visitors rent a car for flexibility. There are also buses, domestic flights, and guided
+                        tours available.</td>
+                </tr>
+                <tr>
+                    <td>What kind of clothes should I pack?</td>
+                    <td>Layered clothing, waterproof jackets, sturdy shoes, hats, and gloves are essential due to
+                        unpredictable weather.</td>
+                </tr>
+                <tr>
+                    <td>Do I need a visa to visit Iceland?</td>
+                    <td>Visitors from the EU/EEA, US, Canada, and many countries do not need a visa for short stays.
+                        Others should check regulations.</td>
+                </tr>
+                <tr>
+                    <td>Are there any cultural customs I should know?</td>
+                    <td>Icelanders are friendly and informal. Respect nature, local rules, and private property.</td>
+                </tr>
+                <tr>
+                    <td>Do I need vaccinations to visit Iceland?</td>
+                    <td>No special vaccinations are required for most travelers, but standard vaccines are recommended.
+                    </td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Multimedia starts -->
+        <div class="video_wrapper">
+            <video controls autoplay muted class="video" src="videos/tiktok.mp4" width="320" height="240">
+            </video>
+
+
+            <iframe loading="lazy" title="YouTube video player"
+                src="https://www.youtube.com/embed/0hZZNZvp0IE?si=HOHurxt24mDOYj7v" width="560" height="315"
+                allowfullscreen="allowfullscreen"></iframe>
+        </div>
+        <section class="email_form">
+            <h2 class="email_title">Send us a message</h2>
+            <form>
+                    <label>From: </label>
+                    <input type="text" name="email" /> <br /> <br />
+                    <label>Message:</label>
+                    <textarea name="message" required></textarea> <br /> <br />
+
+                <button class="main_button" type="submit">Send</button>
+            </form>
+        </section>
+        <!-- Footer starts -->
+        <footer>
+            <div id="about">
+            </div>
+            <p>IcelandTravel</p>
+            <p>McKenna Kewin FINAL</p>
+        </footer>
+
+    </main>
+    <script src="./js/script.js"></script>
+
+</body>
+
+</html>
